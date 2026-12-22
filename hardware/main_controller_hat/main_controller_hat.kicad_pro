@@ -655,7 +655,26 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
+    "net_colors": {
+      "+21V": "rgb(255, 37, 141)",
+      "+21VA": "rgb(255, 37, 141)",
+      "+3.3V": "rgb(255, 37, 141)",
+      "+5V": "rgb(255, 37, 141)",
+      "+5VA": "rgb(255, 37, 141)",
+      "+BATT": "rgb(255, 37, 141)",
+      "CRX1": "rgb(163, 255, 72)",
+      "CTX1": "rgb(163, 255, 72)",
+      "GND": "rgb(85, 108, 255)",
+      "GNDA": "rgb(67, 242, 255)",
+      "R+": "rgb(163, 255, 72)",
+      "R-": "rgb(163, 255, 72)",
+      "RX": "rgb(163, 255, 72)",
+      "SCL": "rgb(163, 255, 72)",
+      "SDA": "rgb(163, 255, 72)",
+      "T+": "rgb(163, 255, 72)",
+      "T-": "rgb(163, 255, 72)",
+      "TX": "rgb(163, 255, 72)"
+    },
     "netclass_assignments": null,
     "netclass_patterns": [
       {
@@ -860,7 +879,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "..\\main_controller_hat.csv",
+    "bom_export_filename": "..\\..\\..\\..\\..\\Downloads\\main_controller_hat.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -1108,7 +1127,7 @@
         "uuid": "f9e05184-c88b-4a88-ae9c-ab2bdb32be7c"
       }
     ],
-    "used_designators": "RJ1,R1-39,J1-11,U1-14,#PWR1-72,FH1-2,D1-11,C1-12,H1-4,L1-2,Q1-6",
+    "used_designators": "RJ1,R1-39,J1-12,U1-16,#PWR1-78,FH1-3,D1-16,C1-19,H1-4,L1-3,Q1-7",
     "variants": []
   },
   "sheets": [
